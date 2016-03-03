@@ -9,7 +9,7 @@
 
 # Road Map
 ## Release 0.1
--Draw basic shapes
+- Draw basic shapes
     - Squares
     - Circles
     - Lines
